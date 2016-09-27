@@ -1,0 +1,1 @@
+We recommend you use to Android Studio the last version.
